@@ -5,7 +5,7 @@ Data getter and featurizer - The data we used are from Yelp Dataset Challenge, w
 
 “votes” : “funny”: 0, “useful”: 0, “cool”: 0, “user_id”: “123456789”, “review_id”: “123456789”, “stars”: 4, “date”: “2012-08-12”, “text”: “Burger here tastes really good, but the price is too high.”, “type”: “review”, “business_id”: “123456789"
 
-First step of our data getter is to split text and stars information from others, since our project focus only on the relation between review text and rating star for now. More technically speaking, we transfer the .jxon files to two .csv files. The first .csv files is used for storing rating stars, the 1, 2, 3, 4, 5 “stars” are respectively transfer to value of 0.2, 0.4, 0.6, 0.8, 1.0, and we keep only 1 value for each line. The second .csv files is used for storing review. Each line is occupied by a single review, and each review is broke apart into single word and symbol.For the review we use as an example above, what we get is:
+First step of our data getter is to split text and stars information from others, since our project focus only on the relation between review text and rating star for now. More technically speaking, we transfer the .jxon files to two .csv files. The first .csv files is used for storing rating stars, the 1, 2, 3, 4, 5 “stars” are respectively transfer to value of 0, 0.25, 0.5, 0.75, 1.0, and we keep only 1 value for each line. The second .csv files is used for storing review. Each line is occupied by a single review, and each review is broke apart into single word and symbol.For the review we use as an example above, what we get is:
 
 Burger here tastes really good , but the price is not that good .
 
